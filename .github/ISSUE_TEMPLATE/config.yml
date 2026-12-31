@@ -7,7 +7,7 @@ contact_links:
     url: https://status.anyrouter.dev
     about: Check for active incidents or provider outages before reporting a bug.
   - name: Account or billing (email support@anyrouter.dev)
-    url: mailto:support@anyrouter.dev
+    url: https://anyrouter.dev/contact
     about: Issues here are public. Email us about your account, payments, invoices, or credits.
   - name: Forum (GitHub Discussions)
     url: https://github.com/AnyRouterHQ/issues/discussions
