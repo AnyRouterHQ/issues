@@ -1,0 +1,47 @@
+name: Customer support
+description: Ask for help using AnyRouter. Not for account or billing matters.
+title: "[Support]: "
+labels: ["support"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > [!WARNING]
+        > **This post is public.** Anyone on the internet can read it. Do not include API keys, tokens, passwords, email addresses, or billing details.
+        > For account or billing matters, email support@anyrouter.dev instead.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and https://anyrouter.dev/docs.
+          required: true
+        - label: I understand this post is public and contains no API keys, email addresses, or billing details.
+          required: true
+
+  - type: textarea
+    id: question
+    attributes:
+      label: What do you need help with?
+      description: Describe what you are trying to do and where you are stuck.
+    validations:
+      required: true
+
+  - type: textarea
+    id: tried
+    attributes:
+      label: What have you tried?
+      description: Steps, docs you read, and any error message. Redact keys and personal data.
+
+  - type: input
+    id: model
+    attributes:
+      label: Model ID (if applicable)
+      placeholder: provider/model
+
+  - type: input
+    id: client
+    attributes:
+      label: Client, SDK, or tool (if applicable)
+      placeholder: OpenAI SDK, Claude Code, anyr CLI, ...

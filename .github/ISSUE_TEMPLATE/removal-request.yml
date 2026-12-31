@@ -1,0 +1,60 @@
+name: Removal request
+description: Ask us to remove or correct a model, provider, logo, or page.
+title: "[Removal]: "
+labels: ["removal-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > [!WARNING]
+        > **This post is public.** Anyone on the internet can read it. Do not include API keys, tokens, passwords, email addresses, or billing details.
+        > For account or billing matters, email support@anyrouter.dev instead.
+
+  - type: markdown
+    attributes:
+      value: |
+        To delete your account or personal data, email privacy@anyrouter.dev. To report a security problem, email security@anyrouter.dev. Do not open an issue for either.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I understand this post is public and contains no API keys, email addresses, or billing details.
+          required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What should be removed or corrected?
+      options:
+        - Model listing
+        - Provider or upstream listing
+        - Logo, name, or brand use
+        - Page or other content
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: location
+    attributes:
+      label: Links
+      description: The AnyRouter pages or model IDs this request is about.
+      placeholder: https://anyrouter.dev/model/...
+    validations:
+      required: true
+
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason
+      description: Why should it be removed or corrected?
+    validations:
+      required: true
+
+  - type: input
+    id: relationship
+    attributes:
+      label: Your relationship to it (optional)
+      description: For example, the model author or provider. Do not include personal contact details.

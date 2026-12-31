@@ -6,8 +6,14 @@ body:
   - type: markdown
     attributes:
       value: |
+        > [!WARNING]
+        > **This post is public.** Anyone on the internet can read it. Do not include API keys, tokens, passwords, email addresses, or billing details.
+        > For account or billing matters, email support@anyrouter.dev instead.
+
+  - type: markdown
+    attributes:
+      value: |
         Thanks for reporting a bug. Please include enough detail for us to reproduce the issue.
-        Do not include API keys, provider keys, tokens, passwords, or personal data.
 
   - type: checkboxes
     id: checks
@@ -18,7 +24,7 @@ body:
           required: true
         - label: I checked https://status.anyrouter.dev for active incidents.
           required: true
-        - label: I removed secrets and personal data from this report.
+        - label: I understand this post is public and contains no API keys, email addresses, or billing details.
           required: true
 
   - type: dropdown
@@ -29,7 +35,6 @@ body:
       options:
         - API / inference
         - Dashboard
-        - Billing / credits
         - Models / routing
         - Docs / website
         - CLI

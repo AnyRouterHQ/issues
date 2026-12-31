@@ -47,9 +47,13 @@ This repository is the public tracker for AnyRouter requests and issue reports. 
 
 | Use case | Template | Examples |
 | --- | --- | --- |
-| **Report a bug** | [Bug report](https://github.com/AnyRouterHQ/issues/issues/new?template=bug-report.yml) | API errors, incorrect routing, dashboard problems, billing or usage issues, broken docs links, CLI issues |
+| **Report a bug** | [Bug report](https://github.com/AnyRouterHQ/issues/issues/new?template=bug-report.yml) | API errors, incorrect routing, dashboard problems, broken docs links, CLI issues |
 | **Request a new upstream/provider integration** | [Upstream provider integration](https://github.com/AnyRouterHQ/issues/issues/new?template=upstream-provider-integration.yml) | Add a new provider, add an OpenAI/Anthropic-compatible endpoint, add Decision or System One API support, request specific models from a provider |
 | **Request a feature or improvement** | [Feature request](https://github.com/AnyRouterHQ/issues/issues/new?template=feature-request.yml) | Product ideas, API improvements, dashboard changes, documentation improvements, developer experience requests |
+| **Get help using AnyRouter** | [Customer support](https://github.com/AnyRouterHQ/issues/issues/new?template=customer-support.yml) | Setup questions, client or SDK configuration |
+| **Ask for a removal or correction** | [Removal request](https://github.com/AnyRouterHQ/issues/issues/new?template=removal-request.yml) | Model or provider listings, logo or brand use, page content |
+
+For open-ended questions and ideas, use the [forum](https://github.com/AnyRouterHQ/issues/discussions).
 
 ## Before you open an issue
 

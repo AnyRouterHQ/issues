@@ -6,9 +6,15 @@ body:
   - type: markdown
     attributes:
       value: |
+        > [!WARNING]
+        > **This post is public.** Anyone on the internet can read it. Do not include API keys, tokens, passwords, email addresses, or billing details.
+        > For account or billing matters, email support@anyrouter.dev instead.
+
+  - type: markdown
+    attributes:
+      value: |
         Use this template to request a new upstream/provider integration.
         Please provide accurate, verifiable information so we can review compatibility, routing, and model coverage.
-        Do not include API keys, provider keys, tokens, or other secrets.
 
   - type: checkboxes
     id: checks
@@ -19,7 +25,7 @@ body:
           required: true
         - label: I included a public model listing/catalog page for verification.
           required: true
-        - label: I removed secrets and private credentials from this request.
+        - label: I understand this post is public and contains no API keys, email addresses, or billing details.
           required: true
 
   - type: input
