@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://anyrouter.dev">
+  <a href="https://anyrouter.dev/?utm_source=github&utm_medium=readme&utm_campaign=issues">
     <img src="https://anyrouter.dev/brand/anyrouter-logo.svg" alt="AnyRouter logo" width="220" />
   </a>
 </p>
@@ -11,9 +11,9 @@
 </p>
 
 <p align="center">
-  <a href="https://anyrouter.dev">Website</a> ·
-  <a href="https://anyrouter.dev/docs">Docs</a> ·
-  <a href="https://anyrouter.dev/models">Models</a> ·
+  <a href="https://anyrouter.dev/?utm_source=github&utm_medium=readme&utm_campaign=issues">Website</a> ·
+  <a href="https://anyrouter.dev/docs?utm_source=github&utm_medium=readme&utm_campaign=issues">Docs</a> ·
+  <a href="https://anyrouter.dev/models?utm_source=github&utm_medium=readme&utm_campaign=issues">Models</a> ·
   <a href="https://anyrouter.dev/dashboard">Dashboard</a> ·
   <a href="https://status.anyrouter.dev">Status</a>
 </p>
@@ -22,7 +22,7 @@
 
 ## About AnyRouter
 
-[AnyRouter](https://anyrouter.dev) is an OpenAI- and Anthropic-compatible LLM gateway. Point your existing SDK at one base URL, keep one API key, and switch models by changing the model ID.
+[AnyRouter](https://anyrouter.dev/?utm_source=github&utm_medium=readme&utm_campaign=issues) is an OpenAI- and Anthropic-compatible LLM gateway. Point your existing SDK at one base URL, keep one API key, and switch models by changing the model ID.
 
 - **One endpoint, many providers.** Use `https://anyrouter.dev/api/v1` with OpenAI-compatible clients, or the Anthropic-compatible Messages API, and reach models across many providers.
 - **Automatic routing and failover.** Requests can move to healthy routes when a provider is slow or unavailable.
@@ -76,9 +76,9 @@ Complete information helps us verify the provider, match model IDs correctly, an
 
 ## Links
 
-- Website: [https://anyrouter.dev](https://anyrouter.dev)
-- Documentation: [https://anyrouter.dev/docs](https://anyrouter.dev/docs)
-- Model catalog: [https://anyrouter.dev/models](https://anyrouter.dev/models)
+- Website: [https://anyrouter.dev](https://anyrouter.dev/?utm_source=github&utm_medium=readme&utm_campaign=issues)
+- Documentation: [https://anyrouter.dev/docs](https://anyrouter.dev/docs?utm_source=github&utm_medium=readme&utm_campaign=issues)
+- Model catalog: [https://anyrouter.dev/models](https://anyrouter.dev/models?utm_source=github&utm_medium=readme&utm_campaign=issues)
 - Dashboard: [https://anyrouter.dev/dashboard](https://anyrouter.dev/dashboard)
 - Status: [https://status.anyrouter.dev](https://status.anyrouter.dev)
 - Terms: [https://anyrouter.dev/terms](https://anyrouter.dev/terms)
